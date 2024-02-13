@@ -1,8 +1,6 @@
 # Analysefase profile card - serverside
 > 10-02-2024 onderzocht en gedocumenteerd
 
-_Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een visitekaartje. De data voor het visitekaartje staat in een database die te bereiken is via de API op [whois.fdnd.nl](https://whois.fdnd.nl/). Met deze data ga ik mijn visitekaartje redesignen._
-
 In semester 1 hebben we ons voornamelijk gefocust op de statische inhoud. In het statische web waren webpagina’s vast en veranderden niet zonder handmatige updates. Met het gebruik van JavaScript aan de client side werd het web vervolgens dynamisch. Hier lag de focus op interactive elementen.
 
 Dit semester, aan de serverside, draait de aandacht om dynamische gegevensverwerking en beveiliging. Dynamische inhoud verwijst naar webpagina elementen die tijdens het gebruik kunnen veranderen, bvb in reactie op interacties van de gebruiker of wijzigingen in de database. Dynamische inhoud kan zich dus aanpassen en bijwerken zonder dat de hele pagina opnieuw wordt geladen. Hier gaan wij ons deze semester meer in verdiepen en op focussen.
@@ -68,13 +66,11 @@ De client en server communiceren via HTTP protocollen. De client stuurt verzoeke
 
 ***
 > 11-02-2024
-# Het gebruiken van Node.js om mijn profile card te rebuilden
+## Doelstellingen bouwen van een serverside profilecard
 
-## Wat is Node.js?
+_Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een visitekaartje. De data voor het visitekaartje staat in een database die te bereiken is via de API op [whois.fdnd.nl](https://whois.fdnd.nl/). Met deze data ga ik mijn visitekaartje redesignen._
+# Het gebruiken van Node.js om mijn profile card te rebuilden.
 
-Node.js is een JavaScript runtime omgeving die wordt gebruikt om Javaccript code buiten een webbrowser uit te voeren. Het stelt dus developers in staat om serverside scripts uit te voeren, waardoor ze dynamische webpagina’s kunnen maken. Hiermee kan ik gegevens ophalen uit de database voor een interactievere gebruikerservaring. Node.js wordt vaak gebruikt voor serverside rendering. Hiermee wordt bedoelt dat de server de HTML  files genereert en naar de browser stuurt.
-
-> lees meer over hoe ik Node.js toepas tijdens dit project in de bouwfase
 
 
 
