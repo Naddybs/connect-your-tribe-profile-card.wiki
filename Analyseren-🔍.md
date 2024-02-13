@@ -1,4 +1,5 @@
 # Analysefase profile card - serverside
+> 10-02-2024 onderzocht en gedocumenteerd
 
 _Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een visitekaartje. De data voor het visitekaartje staat in een database die te bereiken is via de API op [whois.fdnd.nl](https://whois.fdnd.nl/). Met deze data ga ik mijn visitekaartje redesignen._
 
@@ -52,6 +53,11 @@ De client en server communiceren via HTTP protocollen. De client stuurt verzoeke
 > Kortom; De client is het deel van de applicatie waarmee de gebruiker rechtstreeks communiceert, terwijl de server het deel is dat de bedrijfslogica en gegevensverwerking afhandelt. De communicatie tussen de client en de server vindt plaats via de HTTP verzoeken en antwoorden, vaak in de vorm van JSON gegevens.
 
 ***
+
+## Wat is Node.js?
+
+Node.js is een JavaScript runtime omgeving die wordt gebruikt om Javaccript code buiten een webbrowser uit te voeren. Het stelt dus developers in staat om serverside scripts uit te voeren, waardoor ze dynamische webpagina’s kunnen maken.
+
 
 
 
