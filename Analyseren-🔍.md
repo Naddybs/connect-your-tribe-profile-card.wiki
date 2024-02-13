@@ -54,10 +54,22 @@ De client en server communiceren via HTTP protocollen. De client stuurt verzoeke
 
 ***
 
+## Het doel van het werken op de server inplaats van de browser
+
+**Gegevensverwerking:** 
+- De server is verantwoordelijk voor het verwerken van bedrijfslogica en het beheren van gegevens. Dit omvat het uitvoeren van berekeningen, het valideren van gegevens, het communiceren van databases etc. Dit is belangrijk voor de veiligheid van gegevens.
+**Beveiliging:** 
+- Veel gevoelige bewerkingen, zoals het bijwerken van gebruikersgegevens of het verwerken van betalingen, moeten op de server worden uitgevoerd om de veiligheid te waarborgen. Als deze bewerkingen direct in de browser worden uitgevoerd, zou dit de beveiliging van de applicatie in gevaar brengen.
+
+### Hoe wordt backend toegepast in tegenstelling tot frontend?
+**Admin (backend/server)**: 
+- Een server, die vaak wordt beheerd door een backend developer of beheerder, is verantwoordelijk voor het beheren van bedrijfslogica, het verwerken van gegevens en het aanbieden van API routes. Deze server kan ook communiceren met een database om gegevens op te slaan, op te halen, bij te werken en te verwijderen.
+
+
+
 ## Wat is Node.js?
 
 Node.js is een JavaScript runtime omgeving die wordt gebruikt om Javaccript code buiten een webbrowser uit te voeren. Het stelt dus developers in staat om serverside scripts uit te voeren, waardoor ze dynamische webpagina’s kunnen maken.
-
 
 
 
