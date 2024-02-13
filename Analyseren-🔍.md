@@ -9,44 +9,38 @@ Dit semester, aan de serverside, draait de aandacht om dynamische gegevensverwer
 ***
 
 ## Client side
-- Wat is het?
+### Wat is het?
+- De client side verwijst naar de kant van een webapplicatie die op de computer of het apparaat van de gebruiker draait.
+- Dit omvat dus de webbrowser van de gebruiker, waarin HTML, CSS en JavaScript worden uitgevoerd.
 
-De client side verwijst naar de kant van een webapplicatie die op de computer of het apparaat van de gebruiker draait.
-Dit omvat dus de webbrowser van de gebruiker, waarin HTML, CSS en JavaScript worden uitgevoerd.
+### Wat gebeurt er daar?
+- HTML definieert de structuur van de webpagina
+- CSS geeft de pagina stijl en lay out
+- JavaScript zorgt voor interactie en dynamiek
 
-- Wat gebeurt er daar?
+### Doel:
+- Weergeven en tonen van inhoud aan de gebruiker
+- Verzorgen van gebruiksinteracties
+- Beheer van gebruikservaring
 
-HTML definieert de structuur van de webpagina
-CSS geeft de pagina stijl en lay out
-JavaScript zorgt voor interactie en dynamiek
+##  Server side
+### Wat is het?
+- De server side verwijst naar de kant van een webapplicatie die op de server draait.
+- Dit omvat dus de serversoftware die wordt gebruikt om verzoeken van de client te verwerken.
 
-- Doel:
+### Wat gebeurt er daar?
+- Verwrking van aanvragen en het leveren van dynamische inhoud aan de client
+- Communicatie met databases
 
-Weergeven en tonen van inhoud aan de gebruiker
-Verzorgen van gebruiksinteracties
-Beheer van gebruikservaring
+### Doel:
+- databasebeheer en toegang
+- Verwerking van gegevens
+- Server beveiliging en configuratie
 
-### Server side
-- Wat is het?
-
-De server side verwijst naar de kant van een webapplicatie die op de server draait.
-Dit omvat dus de serversoftware die wordt gebruikt om verzoeken van de client te verwerken.
-
-- Wat gebeurt er daar?
-
-Verwrking van aanvragen en het leveren van dynamische inhoud aan de client
-Communicatie met databases
-
-- Doel:
-
-databasebeheer en toegang
-Verwerking van gegevens
-Server beveiliging en configuratie
-
-_samenwerking_
+### samenwerking
 In principe werken de client en serverside samen in een webapplicatie. De client side zorgt dus voor de gebruikersinterface en ervaring, terwijl de serverside zorgt voor de verwerking van gegevens. De client side is dus wat de gebruiker ziet en interactie mee heeft, terwijl de serverside de achterliggende kracht is die verantwoordelijk is voor het verwerken van gegevens en het leveren van informatie aan de client.
 
-_communicatie_
+### communicatie
 De client en server communiceren via HTTP protocollen. De client stuurt verzoeken naar de server ( bvb een GET verzoek om info op te halen), en de server reageert met de gevraagde gegevens.
 
 > Kortom; De client is het deel van de applicatie waarmee de gebruiker rechtstreeks communiceert, terwijl de server het deel is dat de bedrijfslogica en gegevensverwerking afhandelt. De communicatie tussen de client en de server vindt plaats via de HTTP verzoeken en antwoorden, vaak in de vorm van JSON gegevens.
