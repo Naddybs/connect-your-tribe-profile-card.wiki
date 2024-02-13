@@ -10,29 +10,35 @@ Dit semester, aan de serverside, draait de aandacht om dynamische gegevensverwer
 
 ## Client side
 - Wat is het?
+
 De client side verwijst naar de kant van een webapplicatie die op de computer of het apparaat van de gebruiker draait.
 Dit omvat dus de webbrowser van de gebruiker, waarin HTML, CSS en JavaScript worden uitgevoerd.
 
 - Wat gebeurt er daar?
+
 HTML definieert de structuur van de webpagina
 CSS geeft de pagina stijl en lay out
 JavaScript zorgt voor interactie en dynamiek
 
 - Doel:
+
 Weergeven en tonen van inhoud aan de gebruiker
 Verzorgen van gebruiksinteracties
 Beheer van gebruikservaring
 
 ### Server side
 - Wat is het?
+
 De server side verwijst naar de kant van een webapplicatie die op de server draait.
 Dit omvat dus de serversoftware die wordt gebruikt om verzoeken van de client te verwerken.
 
 - Wat gebeurt er daar?
+
 Verwrking van aanvragen en het leveren van dynamische inhoud aan de client
 Communicatie met databases
 
 - Doel:
+
 databasebeheer en toegang
 Verwerking van gegevens
 Server beveiliging en configuratie
