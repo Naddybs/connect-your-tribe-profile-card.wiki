@@ -66,10 +66,17 @@ De client en server communiceren via HTTP protocollen. De client stuurt verzoeke
 - Een server, die vaak wordt beheerd door een backend developer of beheerder, is verantwoordelijk voor het beheren van bedrijfslogica, het verwerken van gegevens en het aanbieden van API routes. Deze server kan ook communiceren met een database om gegevens op te slaan, op te halen, bij te werken en te verwijderen.
 
 
+***
+> 11-02-2024
+# Het gebruiken van Node.js om mijn profile card te rebuilden
 
 ## Wat is Node.js?
 
-Node.js is een JavaScript runtime omgeving die wordt gebruikt om Javaccript code buiten een webbrowser uit te voeren. Het stelt dus developers in staat om serverside scripts uit te voeren, waardoor ze dynamische webpagina’s kunnen maken.
+Node.js is een JavaScript runtime omgeving die wordt gebruikt om Javaccript code buiten een webbrowser uit te voeren. Het stelt dus developers in staat om serverside scripts uit te voeren, waardoor ze dynamische webpagina’s kunnen maken. Hiermee kan ik gegevens ophalen uit de database voor een interactievere gebruikerservaring. Node.js wordt vaak gebruikt voor serverside rendering. Hiermee wordt bedoelt dat de server de HTML  files genereert en naar de browser stuurt.
+
+> lees meer over hoe ik Node.js toepas tijdens dit project in de bouwfase
+
+
 
 
 
