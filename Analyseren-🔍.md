@@ -72,7 +72,11 @@ De client en server communiceren via HTTP protocollen. De client stuurt verzoeke
 - Gegevens uit de database ophalen en weergeven op mijn profilecard.
 - Rekening houden met gebruikers (toegankelijkheid)
 
-
+### Dod's
+- Je hebt je visitekaartje gemaakt met Node
+- Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+- Je kaartje is gepubliceerd via cyclic.sh
+- Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
 
 
 
