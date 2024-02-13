@@ -26,8 +26,9 @@ Dit semester, aan de serverside, draait de aandacht om dynamische gegevensverwer
 </details>
 
 
-##  Server side
+## Server side
 <details><summary>Uitleg</summary>
+
 ### Wat is het?
 - De server side verwijst naar de kant van een webapplicatie die op de server draait.
 - Dit omvat dus de serversoftware die wordt gebruikt om verzoeken van de client te verwerken.
