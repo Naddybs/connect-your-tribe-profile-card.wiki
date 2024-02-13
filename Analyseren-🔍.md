@@ -68,8 +68,10 @@ De client en server communiceren via HTTP protocollen. De client stuurt verzoeke
 > 11-02-2024
 ## Doelstellingen bouwen van een serverside profilecard
 
-_Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een visitekaartje. De data voor het visitekaartje staat in een database die te bereiken is via de API op [whois.fdnd.nl](https://whois.fdnd.nl/). Met deze data ga ik mijn visitekaartje redesignen._
-# Het gebruiken van Node.js om mijn profile card te rebuilden.
+- Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een visitekaartje. De data voor het visitekaartje staat in een database die te bereiken is via de API op [whois.fdnd.nl](https://whois.fdnd.nl/). Met deze data ga ik mijn visitekaartje redesignen.
+- Gegevens uit de database ophalen en weergeven op mijn profilecard.
+- Rekening houden met gebruikers (toegankelijkheid)
+
 
 
 
